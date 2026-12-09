@@ -1,0 +1,8 @@
+uint16 OK=0
+uint16 INVALID_STATE=1
+uint16 INVALID_SESSION=2
+uint16 TIMEOUT=3
+uint16 INVALID_DATA=4
+uint16 NOT_IMPLEMENTED=5
+uint16 code
+string message

@@ -1,0 +1,7 @@
+string session_id
+string sample_id
+---
+welding_interface/OperationStatus status
+welding_interface/OperationStatus fusion_status
+string frame_id
+std_msgs/Header header

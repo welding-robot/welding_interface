@@ -1,0 +1,5 @@
+string session_id
+uint64 cloud_revision
+---
+welding_interface/OperationStatus status
+welding_interface/SeamResult result
