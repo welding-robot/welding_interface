@@ -1,0 +1,18 @@
+uint8 SCAN_ONLY=0
+uint8 FULL_TASK=1
+uint8 mode
+# If true, return to configured return_named_target after successful scanning.
+# Legacy field name retained for compatibility.
+bool return_to_initial
+---
+welding_interface/OperationStatus status
+string session_id
+uint64 cloud_revision
+uint32 captured_frames
+# True when the configured named return target was reached.
+bool returned_to_initial
+---
+string stage
+uint32 capture_index
+uint32 capture_total
+string message
