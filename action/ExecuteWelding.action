@@ -4,6 +4,12 @@ uint8 mode
 # If true, return to configured return_named_target after successful scanning.
 # Legacy field name retained for compatibility.
 bool return_to_initial
+# Empty means all seams returned by detect_seam. Matching is by Seam.id.
+string[] seam_ids
+# Selects the configured welding process profile.
+string process_profile
+# When true, generate and execute robot paths without enabling arc output.
+bool dry_run
 ---
 welding_interface/OperationStatus status
 string session_id
@@ -11,8 +17,14 @@ uint64 cloud_revision
 uint32 captured_frames
 # True when the configured named return target was reached.
 bool returned_to_initial
+uint32 planned_seams
+uint32 completed_seams
+string[] completed_seam_ids
 ---
 string stage
 uint32 capture_index
 uint32 capture_total
+string seam_id
+uint32 seam_index
+uint32 seam_total
 string message
