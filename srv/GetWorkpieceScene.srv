@@ -1,0 +1,15 @@
+# Only available for a successful registration of this exact scan.
+string session_id
+uint64 cloud_revision
+---
+welding_interface/OperationStatus status
+std_msgs/Header header
+string session_id
+uint64 cloud_revision
+string model_id
+# CAD origin in header.frame_id, before the shared scene/trajectory height refinement.
+geometry_msgs/Pose workpiece_pose
+float64 registration_rmse_m
+float64 registration_inlier_ratio
+# XYZ in the same frame and acquisition revision. Includes the observed ground.
+sensor_msgs/PointCloud2 fused_cloud
